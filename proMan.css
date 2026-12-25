@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+	background-color: #F5F3EF;
+}
+.divCart,
+.products{
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+.divCart h1,
+.products h1{
+    text-align: center;
+    margin: 3rem 0;
+    text-shadow: 0 0 10px #836D4E;
+	color: #493D2C;
+}
+.divCart .cartForm{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.divCart .cartForm input{
+    width: 260px;
+    padding: 10px;
+    margin: 6px 0;
+    font-size: 14px;
+}
+/*
+.divCart .cart input[type="file"]::file-selector-button{
+   border: transparent;
+   border-radius: 40px;
+   background-color: rgb(190, 159, 159);
+   padding: 7px;
+   margin: 5px;
+   font-weight: bold;
+   font-size: 16px;
+   cursor: pointer;
+}
+ */
+.divCart .cartForm input[type="file"]{
+    display: none;
+}
+.btninput{
+	display:flex;
+    justify-content: space-between;
+	align-items: center;
+ }
+label,
+.btnAdd,
+.btnSave{
+   border: transparent;
+   border-radius: 40px;
+   background-color: #D3C7B6;
+   color:  #836D4E;
+   padding: 7px 10px;
+   margin: 1rem;
+   font-weight: bold;
+   font-size: 18px;
+   cursor: pointer;
+}
+.products{
+	 max-width: 1200px;
+	 margin: 2rem auto;
+}
+.products .cartProducts{
+	display: flex;
+    /* flex-direction: column; */
+    justify-content: space-between;
+    align-items: center;
+	gap: 2rem;
+	flex-wrap: wrap;
+}
+.products .cartProducts .cart{
+	/* background-color: #D3C7B6; */
+	color: #66553D;
+	width: 300px;
+	border: transparent;
+	/* border-radius: 40px  80px 40px 80px; */
+	text-align: center;
+	padding: 17px;
+	box-shadow: 0 0 10px #836D4E;
+	
+}
+h3,h4{
+	font-size: 24px;
+	color: #66553D;
+}
+h4{
+	font-size: 20px;
+	color: #66553D;
+}
+.cart img{
+	width: 200px;
+	height: 200px;
+	border: transparent;
+	border-radius: 40px  80px 40px 80px;
+	margin: 12px 0;
+	padding: 15px;
+}
+.cart button{
+   border: transparent;
+   border-radius: 40px  80px 40px 80px;
+   background-color: #D3C7B6;
+   color:  #836D4E;
+   padding: 7px 17px;
+   margin: 10px;
+   font-weight: bold;
+   font-size: 14px;
+   cursor: pointer;
+}
+.quantity span{
+	font-size: 20px;
+	color: #66553D;
+	font-weight: bolder;
+}
+.quantity button{
+	background-color: #D3C7B6;
+    color:  #836D4E;
+	cursor: pointer;
+	padding: 7px;
+    margin: 10px;
+    font-weight: bold;
+    font-size: 14px;
+	border: transparent;
+    border-radius: 7px;
+}
+.btninput .btnSave{
+	display: none;
+}
